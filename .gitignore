@@ -1,0 +1,72 @@
+# Visual Studio / .NET
+.vs/
+.vscode/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Bb]in/
+[Oo]bj/
+**/bin/
+**/obj/
+
+# Test results
+[Tt]est[Rr]esults/
+
+# NuGet packages
+*.nupkg
+packages/
+
+# Publish output
+publish/
+*/publish/
+*.Publish.xml
+
+# Rider
+.idea/
+
+# ReSharper
+_ReSharper*/
+*.DotSettings.user
+
+# DotCover
+*.dotCover
+
+# Coverage and reports
+coverage*/
+*.coverage
+*.coveragexml
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.pid
+
+# OS generated files
+Thumbs.db
+.DS_Store
+
+# User-specific files
+*.userprefs
+
+# Database files
+*.db
+*.sqlite
+
+# Ignore generated NuGet lock files
+project.lock.json
+project.fragment.lock.json
+
+# Node / front-end artifacts (if any)
+node_modules/
+npm-debug.log*
+
+# Docker
+docker-compose.override.yml
+
+# Secret files (uncomment if you store secrets in the repo)
+# secrets.json
+# appsettings.*.Secret.json

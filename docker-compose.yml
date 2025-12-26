@@ -1,0 +1,13 @@
+services:
+  relojbot:
+    container_name: relojbot
+    build:
+      context: .
+      dockerfile: Dockerfile
+    restart: unless-stopped
+
+    volumes:
+      - F:/Grabaciones:/app/Grabaciones
+
+    environment:
+      ASPNETCORE_ENVIRONMENT: Production
